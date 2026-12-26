@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark"><meta name="description" content="Understand bank, college and government forms in simple English, Hindi and Tamil.">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml"><title>FormSaathi</title>
+</head>
+<body>
+  <header><div class="row between"><h1>FormSaathi</h1><div class="row" id="langs" role="group" aria-label="Language"><button data-lang="en">English</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="ta" lang="ta">தமிழ்</button></div></div><p id="intro" class="lead"></p></header>
+  <main>
+    <div class="card"><div class="row"><label class="button main" for="photo" id="photolabel"></label><input id="photo" class="hidden" type="file" accept="image/*"><button id="sample"></button></div>
+      <details><summary id="typelabel"></summary><textarea id="text" rows="5" aria-labelledby="typelabel"></textarea><button id="read" style="margin-top:8px"></button></details>
+      <p id="status" role="status"></p><p class="soft small" id="privacy"></p></div>
+    <div id="result"></div>
+    <label for="search" id="searchlabel"></label><input id="search" type="search" autocomplete="off">
+    <div id="all"></div>
+  </main>
+  <footer id="foot"></footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

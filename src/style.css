@@ -1,0 +1,9 @@
+@import './base.css';
+:root { --wide: 720px; --font: 'Noto Sans', 'Noto Sans Tamil', 'Noto Sans Devanagari'; --bg: #eef5f7; --card: #fff; --ink: #0f2a33; --soft: #4c666f; --line: #cfdfe4; --brand: #0b5c74; --on: #fff; --bad: #a3271b; --badbg: #fde6e2; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0a171c; --card: #12242b; --ink: #e4f1f5; --soft: #9fb9c2; --line: #28424c; --brand: #7fd0e8; --on: #05303e; --bad: #ffa598; --badbg: #45201c; } }
+body { font-size: 18px; line-height: 1.6; } .lead { font-size: 1.1rem; }
+label.main { background: var(--brand); color: var(--on); border-color: var(--brand); font-weight: 600; margin: 0; }
+.field h3 { font-size: 1.2rem; line-height: 1.4; } .field p { margin: 8px 0; } .write { border-left: 4px solid var(--brand); padding-left: 12px; }
+.warn { background: var(--badbg); border-color: var(--bad); } .warn .write { border-color: var(--bad); font-weight: 600; }
+.speak { flex: none; } .speak svg { width: 22px; height: 22px; margin-right: 7px; }
+.english { color: var(--soft); font-size: .92rem; }
